@@ -1,103 +1,74 @@
-import Image from "next/image";
+export const metadata = {
+  title: "GazePro — Where UX Meets Effortless Interaction",
+  description:
+    "Neuromarketing-driven UX improvements, CRO, and usability testing to boost engagement and conversions.",
+};
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.js
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <main
+      className="min-h-screen text-white"
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
+    >
+      {/* HERO */}
+      <section className="mx-auto max-w-5xl px-4 pt-16 pb-16 text-center">
+        <h1 className="text-4xl md:text-5xl font-extrabold leading-tight">
+          Where User Experience Meets
+          <br className="hidden md:block" />
+          Effortless Interaction
+        </h1>
+
+        <p className="mx-auto mt-6 max-w-3xl text-[17px] leading-relaxed text-white/85">
+          our mission is to empower businesses by leveraging neuromarketing
+          insights to optimize user interface and user experience design. We aim to
+          create intuitive and engaging digital environments that captivate users,
+          drive meaningful interactions, and ultimately enhance website performance.
+        </p>
+
+        {/* CTAs */}
+        <div className="mt-8 flex flex-col items-center gap-4">
           <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="/appointment"
+            className="inline-flex items-center justify-center rounded-full bg-violet-600 hover:bg-violet-500 transition px-6 h-11 font-semibold"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
+            Book an Appointment<span className="ml-2">→</span>
+          </a>
+
+          {/* email capture row */}
+          <div className="flex w-full max-w-md items-stretch gap-3">
+            <input
+              type="email"
+              placeholder="Enter Your Email Address"
+              className="flex-1 rounded-xl bg-transparent border border-white/25 px-4 h-11 outline-none placeholder:text-white/60 focus:border-white/50"
             />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+            <button className="rounded-xl bg-violet-600 hover:bg-violet-500 transition px-5 h-11 font-semibold">
+              Sign Up
+            </button>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+      </section>
+      {/* Info Section */}
+      <section className="mx-auto max-w-6xl px-4 py-16 grid md:grid-cols-2 gap-12">
+        <div className="text-left">
+          <h3 className="text-xl font-bold text-white mb-4">What Is Neuromarketing?</h3>
+          <p className="text-white/80 leading-relaxed">
+            it’s a method that combines psychology and marketing to understand how people’s brains react
+            to ads, products, and websites. It uses tools like eye tracking and brain scans to see what
+            catches people’s attention and what makes them decide to buy or interact.
+          </p>
+        </div>
+        <div className="text-left">
+          <h3 className="text-xl font-bold text-white mb-4">Why GazePro?</h3>
+          <p className="text-white/80 leading-relaxed">
+            because by using neuromarketing techniques, we ensure that websites are simple to navigate and
+            that users can easily interact with key features. This leads to better user engagement, fewer
+            frustrations, and more successful conversions. With GazePro, businesses can improve their
+            websites and see better results.
+          </p>
+        </div>
+      </section>
+
+
+    </main>
   );
 }
